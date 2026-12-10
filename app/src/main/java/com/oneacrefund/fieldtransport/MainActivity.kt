@@ -424,7 +424,7 @@ class MainActivity : AppCompatActivity() {
         formContainer.addView(questionCard("Any comments you want to share? If don't have any comment you can Put N/A", required = true, content = commentsBox))
 
         // Submit & Clear Row
-        val actionRow = LinearLayout(this).apply {
+   val actionRow = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             setPadding(0, dp(8), 0, dp(16))
         }
@@ -447,7 +447,7 @@ class MainActivity : AppCompatActivity() {
                 setColor(Color.TRANSPARENT)
                 cornerRadius = dp(6).toFloat()
             }
-            setOnClickListener { clearForm() }
+            setOnClickListener { clearTripFieldsOnly() }
         }
         actionRow.addView(submitBtn)
         actionRow.addView(clearBtn)
@@ -490,7 +490,6 @@ class MainActivity : AppCompatActivity() {
         } catch (_: Throwable) {
         }
     }
-
     // ==================== FIRST-TIME STAFF PHONE REGISTRATION ====================
     private fun isStaffRegistered(): Boolean {
         val prefs = getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
