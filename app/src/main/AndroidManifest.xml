@@ -8,6 +8,8 @@
 
     <application
         android:allowBackup="true"
+        android:icon="@drawable/oaf_logo"
+        android:roundIcon="@drawable/oaf_logo"
         android:label="OAF Field Team Transportation Cost"
         android:supportsRtl="true"
         android:theme="@style/Theme.AppCompat.Light.NoActionBar">
