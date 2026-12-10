@@ -51,8 +51,7 @@ import kotlin.concurrent.thread
 class MainActivity : AppCompatActivity() {
 
     companion object {
-        // Replace with your deployed Google Apps Script Web App URL
-        private const val SCRIPT_URL = "https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec"
+        private const val SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz8aV2TlcgcmCAIR0QwVerZXFU0wZaqFVI4bgXb0wnpq2DbvJr-Ds7ltlGQnmjukpGC0Q/exec"
         private const val REQ_PICK_RECEIPTS = 2001
         private const val REQ_LOCATION_PERM = 2002
         private const val MAX_RECEIPT_FILES = 10
