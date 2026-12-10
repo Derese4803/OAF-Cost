@@ -51,7 +51,7 @@ import kotlin.concurrent.thread
 class MainActivity : AppCompatActivity() {
 
     companion object {
-        private const val SCRIPT_URL = "https://script.google.com/a/macros/oneacrefund.org/s/AKfycby-dswQQz2azbrev6ka39ZalQIkTHSsQQ4wAdR-Tlx6IBB9_9fDuwibamZoHBkhJ3OiTA/exec"
+        private const val SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxqAupVkbRf93Pr5MBiAfYsCB5DaOLcmz0edzl07dWlg2Ksp2gBsgFDRmaMYfPF8WSe2Q/exec"
         private const val REQ_PICK_RECEIPTS = 2001
         private const val REQ_LOCATION_PERM = 2002
         private const val MAX_RECEIPT_FILES = 10
